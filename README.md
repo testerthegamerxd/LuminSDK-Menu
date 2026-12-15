@@ -21,6 +21,7 @@ Here is a complete list of files and what they are for
 * ``index.html`` The first page 
 * ``index1.html`` A copy of the first page that plays different audio and is meant to load after pressing back on page 2
 * ``index2.html`` The second page
+* ``lumin-menu.js`` Replaces the placeholder Wii channels with the Lumin SDK game catalog
 * ``scroll.wav`` The scroll to next page sound
 * ``style.css`` The StyleSheet code
 * ``time.js`` The JavaScript that manages the date and time
@@ -79,3 +80,6 @@ Here is a complete list of JavaScript functions and what they are for
 
 # 3-2 Channel Labels
 * To create a new channel label copy the code for ``hoverchanelfx[1-12]()`` and ``killlabel[1-12]()`` and switch out the number and make sure it matches your new id
+
+# 4 Lumin Game Catalog
+Each menu page loads the Lumin SDK from jsDelivr and initializes its full game catalog in place of the placeholder Wii channels. The catalog requires an internet connection to load.
