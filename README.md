@@ -81,5 +81,5 @@ Here is a complete list of JavaScript functions and what they are for
 # 3-2 Channel Labels
 * To create a new channel label copy the code for ``hoverchanelfx[1-12]()`` and ``killlabel[1-12]()`` and switch out the number and make sure it matches your new id
 
-# 4 Lumin Game Catalog
-Each menu page loads the Lumin SDK from jsDelivr and initializes its full game catalog in place of the placeholder Wii channels. The catalog requires an internet connection to load.
+# 4 Lumin Game Channels
+Each menu page loads the Lumin SDK in headless mode. The Wii-style channel grid displays game thumbnails and titles from the SDK, and selecting a channel launches that game. The Back and Next controls page through the full catalog, 12 games at a time. The catalog requires an internet connection to load.
